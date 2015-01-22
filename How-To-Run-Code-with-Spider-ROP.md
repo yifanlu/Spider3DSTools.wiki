@@ -5,7 +5,7 @@
 
 ## Building
 
-1. Get the ARM EABI toolchain here: [https://launchpad.net/gcc-arm-embedded/+download]
+1. Get the ARM EABI toolchain here: https://launchpad.net/gcc-arm-embedded/+download
 2. Make sure your PATH variable set accordingly to use the toolchin
 3. Run ```make```
 4. Copy ```code.bin``` to your 3DS SD card if you wish to run code.
