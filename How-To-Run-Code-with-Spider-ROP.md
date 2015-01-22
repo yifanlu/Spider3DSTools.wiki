@@ -1,19 +1,19 @@
 ## Writing your ARM11 Payload
 
-1. Open up ```code.c```
-2. Insert the code you wish to run in the ```uvl_entry``` function. Note that all code is position independent and read-only! This means you cannot have non-const global variables. You may wish to call functions from Spider's code by creating function pointers that point into Spider.
+1. Open up `code.c`
+2. Insert the code you wish to run in the `uvl_entry` function. Note that all code is position independent and read-only! This means you cannot have non-const global variables. You may wish to call functions from Spider's code by creating function pointers that point into Spider.
 
 ## Building
 
 1. Get the ARM EABI toolchain here: https://launchpad.net/gcc-arm-embedded/+download
 2. Make sure your PATH variable set accordingly to use the toolchin
-3. Run ```make```
-4. Copy ```code.bin``` to your 3DS SD card if you wish to run code.
+3. Run `make`
+4. Copy `code.bin` to your 3DS SD card if you wish to run code.
 
 ## Converting ROP to JS
 
-1. Compile "browserify" with ```gcc -o browserify browserify.c```
-2. Run ```browserify LoadCode.dat > js_output.txt``` and your JS payload will be in ```js_output.txt``
+1. Compile "browserify" with `gcc -o browserify browserify.c`
+2. Run `browserify LoadCode.dat > js_output.txt` and your JS payload will be in `js_output.txt`
 
 ## Loading Your Code
 
@@ -84,5 +84,5 @@
 </body>
 </html>
 ```
-3. Replace ```YOUR PAYLOAD HERE``` with the output of "browserify" (copy from ```js_output.txt``` if you followed the steps above)
+3. Replace `YOUR PAYLOAD HERE` with the output of "browserify" (copy from `js_output.txt` if you followed the steps above)
 4. Host "frame.html" and "exploit.html" on a local web server and visit it on your 3DS.
