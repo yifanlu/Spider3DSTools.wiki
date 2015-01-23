@@ -1,0 +1,1 @@
+Compile this https://gist.github.com/yifanlu/9cd6ee151baa79cd73d5 as directed https://github.com/smealum/regionthree and then you can "browserify" it and load it without needing any file on the SD card.
